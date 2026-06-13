@@ -1,0 +1,72 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/dji/mavic/protos/Mavic2Pro.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.024997362824113103 -0.0016271207576747885 0.9996861929275003 3.2715519734251526
+  position 3.1280082206198827 0.23332330173283533 -2.188527682203922
+  followType "None"
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  translation -19.2433 27.9372 -2.7
+  rotation 0 0 -1 1.01447
+  floorSize 2000 2000
+}
+Solid {
+  translation 0 21 7
+  children [
+    Shape {
+      geometry Box {
+        size 20 20 20
+      }
+    }
+  ]
+  name "solid(1)"
+  boundingObject Box {
+    size 20 20 20
+  }
+}
+Solid {
+  translation -2 -15 7
+  children [
+    Shape {
+      geometry Box {
+        size 20 20 20
+      }
+    }
+  ]
+  name "solid(2)"
+  boundingObject Box {
+    size 20 20 20
+  }
+}
+Solid {
+  translation -47.21 -15 7
+  children [
+    Shape {
+      geometry Box {
+        size 20 20 20
+      }
+    }
+  ]
+  name "solid(3)"
+  boundingObject Box {
+    size 20 20 20
+  }
+}
+Mavic2Pro {
+  hidden position_0_0 -5.346041610076058e-09
+  hidden position_5_0 1.2538577987416465e-08
+  hidden position_6_0 4.798286463927596e-09
+  translation -0.004691341424718415 -2.9094569631299837e-07 -2.634427480167756
+  rotation 6.395939394166286e-05 -0.9999999979465208 4.0192427113170555e-06 0.07011290987022535
+}
